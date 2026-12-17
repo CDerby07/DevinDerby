@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+	<meta name="description" content="This is an example of a meta description. This will often show up in search results so it is important to write a high quality description for each page of a website">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="style.css">
+	<title>DEVIN DERBY::HOME</title>
+</head>
+<body>
+	<header>
+		<h1>Devin Derby Memorial Site</h1>
+	</header>
+<!-- This is a comment -->
+	<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="photography.html">Photography</a></li>
+    <li><a href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+<div class="home-hero">
+</div>
+	<main>
+	 <div class="container-fluid">
+    	<div class="row">
+      	<div class="col-sm-12">
+      		<img src="images/logo.jpg" width="1000" height="500" alt="Devin Derby logo" class="img-fluid logo">
+      		<h2>Welcome to Devin Derby's Memorial Site</h2>
+      		<h2>(Website Work in Progress)</h2>
+      		<img src="images/movietape4.jpg" width="2000" height="500" alt="film divider" class="img-fluid divider">
+      	</div>
+    	</div>
+ 			<div style="background-color: white; border: 4px groove #121212; padding: 2px auto;">
+ 				<div class="row align-items-center">
+ 					<div class="col-md-6">
+  					<img src="images/home-hero.jpg" width="400" height="600" alt="" class="home-hero">
+  				</div>
+  				<div class="col-md-6">
+  				<h3>In loving Memory</h3>
+					<p>When I look at Devin’s photography, I think of his tenacity and unwavering pursuit of capturing a moment through his eyes. His dedication to finding the right lighting and the hours he spent in the darkroom speak to how deeply he cared about getting every detail just right. He had an extraordinary gift for noticing beauty—a weathered face, a fleeting glance, or the raw, honest texture of a moment left completely unstaged. His images don't ask for attention; they simply hold space for real human connection and dignity, capturing people just as they are with deep empathy, patience, and an artist's eye. </p>
+					<p>-Mary Derby</p>
+  			</div>
+  		</div>
+  	</div>
+  		<div class="row">
+  			<div class="col-md-12">
+  				<img src="images/movietape4.jpg" width="2000" height="500" alt="film divider" class="img-fluid divider">
+  			</div>
+  		</div>
+  	</div>
+			<div class="row">
+  			<div class="col-md-12">
+  				<div class="gallery">
+						<div class="preview">
+							<div style="background-color: white; border: 4px groove #121212; padding: 2px auto;">
+		        		<img id="preview" src="images/slide1.png" alt="devin and wine"  height="600" width="600"/>
+		    			
+		    <!-- Clickable thumbnails. Clicking one swaps the preview image above. -->
+		    				<div class="gallery-thumbnails">
+
+			        	<img onclick="document.getElementById('preview').src = document.getElementById('img1').src; document.getElementById('preview').alt = document.getElementById('img1').alt;" id="img1" src="images/slide1.png" alt="wine picture" />
+
+			        	<img onclick="document.getElementById('preview').src = document.getElementById('img2').src; document.getElementById('preview').alt = document.getElementById('img2').alt;" id="img2" src="images/slide2.png" alt="devin hands on knees" />
+
+			        	<img onclick="document.getElementById('preview').src = document.getElementById('img3').src; document.getElementById('preview').alt = document.getElementById('img3').alt;" id="img3" src="images/slide3.png" alt="devin hat" />
+
+			        	<img onclick="document.getElementById('preview').src = document.getElementById('img4').src; document.getElementById('preview').alt = document.getElementById('img4').alt;" id="img4" src="images/slide4.png" alt="boxing gloves" />
+
+			        	<img onclick="document.getElementById('preview').src = document.getElementById('img5').src; document.getElementById('preview').alt = document.getElementById('img5').alt;" id="img5" src="images/slide5.png" alt="broken glass" />
+							</div>
+						</div>
+					</div>	
+  			</div> 
+  		</div>
+  	</div>	
+	</main>
+
+	<footer>
+		
+
+		<a href="https://www.linkedin.com/in/chloe-derby/"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+
+		<p><a href="mailto:chloe.derby@gmail.com">Email Me</a> &bull;
+		<a href="tel:612-709-2772">Call Me</a> &bull;
+		<a href="sms:612-709-2772">Text Me</a></p>
+		<p><a href="https://saintpaul.edu" target="_blank">Saint Paul College</a><p>
+		<small>&copy; 2026 Chloe Derby. All rights reserved.</small>
+	</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

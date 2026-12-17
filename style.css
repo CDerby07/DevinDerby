@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&display=swap');
+
+body{
+	background-color: white;
+	font-family: "BJCree", serif;
+	margin: 0;
+}
+header{
+	text-align: center;
+  background-color: black;
+  color: white;
+  border: 4px groove #121212; 
+  padding: 2px auto;
+}
+header h1{
+  margin-bottom: 0;
+}
+/* This is a comment */
+/* Website Links except the nav */
+a:link{
+  color: black;
+}
+a:visited{
+  color: blue;
+}
+a:hover{
+  color: gold;
+}
+a:active{
+  color: yellowgreen;
+}
+
+/* Navigation */
+nav{
+  text-align: center;
+  background-color: grey;
+  border-top: 3px solid black;
+  border-bottom: 3px solid black;
+}
+nav ul{
+  list-style-type: none;
+  padding: 0%;
+  margin: 8px 0;
+}
+nav li{
+  display: inline;
+  padding: 10px;
+}
+nav a{
+  text-decoration: none;
+}
+nav a:link{
+  color: white;
+}
+nav a:visited{
+  color: white;
+}
+nav a:hover{
+  color: gold;
+}
+nav a:active{color: yellowgreen;
+}
+main{
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 10px;
+  display: block;
+}
+main h2{
+  text-align: center;
+}
+footer{
+  text-align:center;
+}
+footer{
+  border-top: black 3px solid;
+  text-align: center;
+  background-color: grey;
+}
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 75px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+.logo{
+   margin: 0 auto;
+   display: block;
+} 
+
+.home-hero {
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+button{
+  background-color: grey;
+}
+
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+    font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+  h1{
+    font-size: 1.8em;
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+  h1{
+    font-size: 1.5em;
+}
+i.fa{
+  font-size: 2em;
+  color: black;
+}
+i.fa:hover{
+  color: gold;
+}
